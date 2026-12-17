@@ -18,6 +18,9 @@
 - **TransitLM: A Large-Scale Dataset and Benchmark for Map-Free Transit Route Generation**<br>
   *NIPS 2026*
 
+- **IntBMoE: Integrating Block-Level Conditioning into Expert Composition for Full-Participation Mixture-of-Experts**<br>
+  *ICLR 2027*
+
 ### Preprints
 
 - **SCASRec: A Self-Correcting and Auto-Stopping Model for Generative Route List Recommendation**<br>
@@ -30,9 +33,6 @@
   *arXiv*
 
 - **IntHQ: Task-Interactive Hierarchical Query on Dual-Stream Representations for Generative Recommendation**<br>
-  *arXiv*
-
-- **IntBMoE: Integrating Block-Level Conditioning into Expert Composition for Full-Participation Mixture-of-Experts**<br>
   *arXiv*
 
 ## Repositories
